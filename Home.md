@@ -1,3 +1,3 @@
-# header 1
-## header 2
-### header 3
+# Week 1 and 2 progress:
+
+***
