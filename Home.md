@@ -14,4 +14,20 @@ There are many boosting algorithms like adaboost, brownboost, etc. Their effecti
 
 A lot of the recent techniques seem to rely on some type of deep learning or involves creating a new deep learning based algorithm. There also seems to be interest in contextual and temporal based KGEs. There are approaches with hyperbolic embedding techniques. There is also some papers concerning the security and privacy of KGEs.
 
+### Low-Dimensional Hyperbolic Knowledge Graph Embeddings:
+
+Q) What does it aim to solve ?
+
+Ans: It aims to add logical relation in KGEs.
+
+Q) How is it achieved ?
+
+Ans: This paper uses the existing hyperbolic embedding technique and adds hyperbolic isometrics like rotation and reflection to provide logical realtions along with hierarchical relation provided by hyperbolic embedding. It combines the hyperbolic isometrics using hyperbolic attention mechansim.
+
+Q) How well does it perform ?
+
+Ans: It seems to out perform complEX in MRR. It's performance seems to increase in higher dimensional embedding, even when compared to other models. It seems to be focused on grammatical structure. It will perform well with knowledge bases that have hierarchy and logical relations.
+
+
+
 
