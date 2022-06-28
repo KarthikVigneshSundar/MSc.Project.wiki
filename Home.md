@@ -12,6 +12,6 @@ There are many boosting algorithms like adaboost, brownboost, etc. Their effecti
 
 ## Existing Literature:
 
-A lot of the recent techniques seem to rely on some type of deep learning or involves creating a new deep learning based algorithm.
+A lot of the recent techniques seem to rely on some type of deep learning or involves creating a new deep learning based algorithm. There also seems to be interest in contextual and temporal based KGEs. 
 
 
